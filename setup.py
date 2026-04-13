@@ -13,7 +13,7 @@ setup(
     download_url='https://github.com/DEV3L/python-files-by-date/tarball/{version}'.format(version=get_version()),
     keywords=['dev3l', 'file management'],  # arbitrary keywords
     install_requires=[
-        'pytest==3.0.6',
+        'pytest==9.0.3',
         'coverage==4.3.4',
         'bandit==1.4.0',
         'pylint==1.6.5',
